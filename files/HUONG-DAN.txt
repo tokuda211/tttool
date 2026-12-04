@@ -1,0 +1,89 @@
+TIKTOK TOOL BY MINH HUNG - HƯỚNG DẪN
+
+Máy cần: Windows 10 hoặc 11 (64-bit). Nên có card NVIDIA (RTX 3060 trở lên chạy tốt).
+Ổ đĩa trống khoảng 8 GB.
+
+=====================================================================
+CÀI ĐẶT LẦN ĐẦU (khoảng 15–40 phút, chỉ làm 1 lần)
+=====================================================================
+1. Giải nén CẢ thư mục này ra ổ đĩa, ví dụ D:\TiktokTool.
+   Đừng mở thẳng trong file zip. Đừng để trong Program Files.
+2. Mở TiktokTool.exe.
+   Windows có thể báo "Windows protected your PC" vì file chưa ký số:
+   bấm "More info" → "Run anyway".
+3. Tool tự mở tab ⚙ CÀI ĐẶT. Làm lần lượt:
+   a) Dán khóa DeepSeek → bấm Lưu → bấm Kiểm tra (phải ra "✓ khóa dùng được").
+   b) Dán khóa Gemini nếu có (không bắt buộc) → Lưu → Kiểm tra.
+   c) Bấm CÀI THÀNH PHẦN, chờ đến khi hiện "=== CÀI XONG ===".
+      Tool tự tải Python (python.org), thư viện torch (pytorch.org) và
+      Whisper (huggingface.co), tổng khoảng 5 GB. Đứt mạng thì bấm lại,
+      phần đã tải không tải lại.
+   d) Có CapCut thì xem dòng "Đang dùng:" ở mục CAPCUT có màu xanh chưa.
+      Màu đỏ thì bấm Chọn… chỉ đúng CapCut.exe và thư mục dự án của CapCut,
+      rồi bấm Lưu.
+
+Tab CẮT CLIP và TẢI VIDEO dùng được ngay, không cần bước 3.
+
+=====================================================================
+CẦN KHÓA API GÌ?
+=====================================================================
+1) DEEPSEEK – BẮT BUỘC cho tab LỌC ĐOẠN HAY và PHÂN TÍCH KÊNH
+   - Vào https://platform.deepseek.com → đăng ký (email hoặc Google).
+   - Mục Top up: nạp tiền (thẻ Visa/Mastercard hoặc PayPal). Nạp 2–5 USD
+     là dùng rất lâu: lọc 1 clip 15 phút chưa tới 1 xu, phân tích 1 kênh
+     khoảng 1–3 xu.
+   - Mục API keys → Create new API key → đặt tên bất kỳ → bấm Copy ngay
+     (khóa chỉ hiện 1 lần, dạng sk-xxxxxxxx).
+   - Dán vào ô DeepSeek trong tab CÀI ĐẶT → Lưu.
+   - Báo "hết tiền" (mã 402) thì nạp thêm.
+
+2) GEMINI (Google) – KHÔNG BẮT BUỘC, có lượt miễn phí mỗi ngày
+   - Dùng cho cách lọc "nghe tiếng" ở tab LỌC ĐOẠN HAY. Hết lượt thì
+     tool tự chuyển sang DeepSeek.
+   - Vào https://aistudio.google.com/apikey → đăng nhập Google →
+     Create API key → Copy (dạng AIza...).
+   - Dán vào ô Gemini trong tab CÀI ĐẶT → Lưu.
+
+3) KHÔNG CẦN KHÓA: Cắt clip, Tải video (yt-dlp), Tách cảnh,
+   Whisper nghe lời thoại (chạy bằng card của máy).
+
+Giữ khóa cho riêng mình, không gửi cho ai. Khóa lưu trong máy này
+(tài khoản Windows đang dùng). Muốn xóa: xóa trắng ô rồi bấm Lưu.
+
+=====================================================================
+CÁC TAB
+=====================================================================
+CẮT CLIP: kéo clip vào, đặt "Mỗi part dài" bao nhiêu, bấm BẮT ĐẦU.
+  Kéo video/chữ trong khung xem trước để đổi chỗ, lăn chuột để phóng to.
+  Nút Phát / Dừng (hoặc phím cách), tốc độ -0.1 / +0.1, lật ngang mỗi N giây,
+  thêm TIÊU ĐỀ / PART, nền màu / mờ / ảnh.
+
+TẢI VIDEO: dán link video, playlist, kênh YouTube hoặc kênh TikTok →
+  KIỂM TRA LINK → tích video → TẢI. Lỗi tải thì bấm "Cập nhật yt-dlp".
+  Bị đòi đăng nhập thì chọn file cookies.txt.
+
+LỌC ĐOẠN HAY: thêm clip dài → chọn Chủ đề (hoặc "Tự nhận") và cách lọc →
+  LỌC. Bảng ra các part có điểm, bấm vào 1 dòng để xem thử, tích part cần
+  lấy → TẠO CAPCUT (tắt mở lại CapCut để thấy dự án mới).
+  Kết quả lưu ở thư mục ket-qua\loc-doan-hay cạnh tool.
+
+PHÂN TÍCH KÊNH: dán link kênh TikTok/YouTube → PHÂN TÍCH (3–5 phút).
+  Ra báo cáo + kênh đối thủ (bấm tên kênh để mở). Ô "Tìm kênh giống":
+  dán link video/kênh YouTube để tìm kênh làm nội dung tương tự.
+
+TÁCH CẢNH: chọn clip tổng hợp (dashcam, tai nạn, fail...) → TÁCH CẢNH.
+  Bấm từng dòng để xem. Máy chia sai thì dùng "Gộp với cảnh trên" /
+  "Tách tại chỗ đang phát". Tích cảnh → XUẤT TỪNG CẢNH hoặc GHÉP
+  (tích "Ghép ngẫu nhiên" để xáo thứ tự). Chọn được thư mục lưu.
+
+=====================================================================
+LỖI HAY GẶP
+=====================================================================
+- Tab báo "Thiếu file ...python.exe": chưa bấm CÀI THÀNH PHẦN, hoặc cài chưa xong.
+- Lọc/phân tích báo lỗi khóa: vào CÀI ĐẶT bấm Kiểm tra từng khóa.
+- Không có card NVIDIA: vẫn chạy nhưng nghe lời thoại rất chậm.
+- Chuyển tool sang ổ khác: chép nguyên thư mục là được, không cần cài lại.
+
+Phần mềm mã nguồn mở đi kèm: ffmpeg (GPL, xem ffmpeg-LICENSE.txt, https://ffmpeg.org),
+yt-dlp (Unlicense, https://github.com/yt-dlp/yt-dlp). Tải khi cài: Python (PSF),
+PyTorch (BSD), Transformers (Apache 2.0), Whisper large-v3-turbo của OpenAI (MIT).

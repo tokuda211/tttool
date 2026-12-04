@@ -1,0 +1,122 @@
+{
+    "ban":  "1.0.1",
+    "ngay":  "2026-12-04 20:43",
+    "ghi_chu":  "Ban dau co tu cap nhat: REACTION ca lo, mau CapCut, lat ngang, gop du an CapCut",
+    "file":  [
+                 {
+                     "p":  "TiktokTool.exe",
+                     "sha":  "bc58c592e373e08750767c8035ff0b5e5e07972e4311009118a418faf1e3afa7",
+                     "co":  307712
+                 },
+                 {
+                     "p":  "cai-thanh-phan.ps1",
+                     "sha":  "8e44d89c896ae65b38f5c8dcf69d79c02bf95bf6c402f3e48ac56562c7e88787",
+                     "co":  4069
+                 },
+                 {
+                     "p":  "HUONG-DAN.txt",
+                     "sha":  "4a8b054cc11c3c03752380a7e4d9acb0df8aecf9c250778bcd0a152191efb808",
+                     "co":  5383
+                 },
+                 {
+                     "p":  "tools/capcut.py",
+                     "sha":  "da8b45313cdd5526c8ea31e826536cf1a7c658b0af530d6604d30fcbc7239829",
+                     "co":  3249
+                 },
+                 {
+                     "p":  "tools/chu_de.py",
+                     "sha":  "8c8841bb04c9f568b8e3124546730644d669a64606eaa7b23aa21e8fb9ec5c73",
+                     "co":  11266
+                 },
+                 {
+                     "p":  "tools/deepseek.py",
+                     "sha":  "0ede02caa0d84ea5c4ec2161711b94ab8f54bccb8fa493fd4eb86f3646f03723",
+                     "co":  3096
+                 },
+                 {
+                     "p":  "tools/dung.py",
+                     "sha":  "ba73a13e3fe9d71bef78cc16888f79edb692a64809413f0697a7232c97b28afb",
+                     "co":  12592
+                 },
+                 {
+                     "p":  "tools/gemini.py",
+                     "sha":  "449512f95af2cf9fcb6407635ad647dc214255b4266b429e3a5bd34c00e0268c",
+                     "co":  9244
+                 },
+                 {
+                     "p":  "tools/gemini2.py",
+                     "sha":  "864792c04b94abbae9116c18fbfe6a192ce9308f5362cf6dee20efff6095b8a1",
+                     "co":  14674
+                 },
+                 {
+                     "p":  "tools/kenh.py",
+                     "sha":  "aa9237d3c3d20d75d879874bc9d56bd8c9cb172ce9aa8a03e701201fe2995164",
+                     "co":  20854
+                 },
+                 {
+                     "p":  "tools/loc-ban1.py",
+                     "sha":  "83825cc45a813e66155ca034269511fcda5db37899e5939066dc5a5e5dd62b15",
+                     "co":  10679
+                 },
+                 {
+                     "p":  "tools/loc-ban2.py",
+                     "sha":  "62b77c7e9bffaadafb4d1b9805832f08dccd72bd03c1172550cbe5c87ca671b7",
+                     "co":  27457
+                 },
+                 {
+                     "p":  "tools/loc.py",
+                     "sha":  "726a78e0f2e5fb19a390d421e9d3d868b29eff2c6e88b4b06931a06be2e9b602",
+                     "co":  32221
+                 },
+                 {
+                     "p":  "tools/nghe.py",
+                     "sha":  "883cd09e7379203d4d562de1abf3b5620590b9d6265c0d87dd35cb80e7d38057",
+                     "co":  4288
+                 },
+                 {
+                     "p":  "tools/reaction.py",
+                     "sha":  "226786447c32239a4281632ee5436350f7236b012eb9b8b59ed3eeaf8ad783f8",
+                     "co":  30913
+                 },
+                 {
+                     "p":  "tools/rut_mau.py",
+                     "sha":  "bc9b53bc3ba95864187f4f837edf5caa37cf9665e57278ef2fb76b59d6a3c176",
+                     "co":  1808
+                 },
+                 {
+                     "p":  "tools/tach_vu.py",
+                     "sha":  "a66c600b0877911f6a7b7da170e55e771e7e69398424ddfb4cb82c5311b72958",
+                     "co":  6379
+                 },
+                 {
+                     "p":  "mau/mau-capcut.json",
+                     "sha":  "ff055dbecb55d10d59b956944902c733c7290c34f5999ce93270499d9d260853",
+                     "co":  19124
+                 },
+                 {
+                     "p":  "mau/mau-mojca.json",
+                     "sha":  "b48126ace706e0c91a296744506088bf5e0e857a7cf4c059b85ca3987ae9aaf4",
+                     "co":  31029
+                 },
+                 {
+                     "p":  "mau/mau-new-audit.json",
+                     "sha":  "60a0f20d4e442106550b370f1a99c4d6bd933a72d3af4ed1d22d550fa9cc0b9d",
+                     "co":  53653
+                 },
+                 {
+                     "p":  "mau/rx-Mẫu 1.json",
+                     "sha":  "b32544f868514ba529dd028c27ccac9293ae7b4667976fe4a5f2eddf474bfc1e",
+                     "co":  55762
+                 },
+                 {
+                     "p":  "mau/rx-Mẫu Reaction.json",
+                     "sha":  "2170a3b0fe8224fd07df3a6738875a07a4a6337771e38ff8eb1d953486e6ed6f",
+                     "co":  35122
+                 },
+                 {
+                     "p":  "mau/rx-New audit.json",
+                     "sha":  "7129605e2aa0b60dc53ef4dd7da8399e207bfae59c096a7f5b89dea7ec0c67b3",
+                     "co":  52670
+                 }
+             ]
+}
